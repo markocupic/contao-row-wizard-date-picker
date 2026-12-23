@@ -1,0 +1,12 @@
+{
+  "entrypoints": {
+    "backend": {
+      "css": [
+        "/bundles/markocupiccontaorowwizarddatepicker/backend.css"
+      ],
+      "js": [
+        "/bundles/markocupiccontaorowwizarddatepicker/backend.js"
+      ]
+    }
+  }
+}

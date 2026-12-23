@@ -1,0 +1,8 @@
+# Go to the project directory first
+cd vendor/markocupic/contao-row-wizard-date-picker
+
+# Install the dependencies (builds the node_modules directory)
+npm install
+
+# Build assets
+npm run build
