@@ -37,6 +37,7 @@ class AddDatePickerToRowWizardListenerTest extends ContaoTestCase
         parent::setUp();
 
         $this->timezone = date_default_timezone_get();
+
         date_default_timezone_set('Europe/Zurich');
     }
 

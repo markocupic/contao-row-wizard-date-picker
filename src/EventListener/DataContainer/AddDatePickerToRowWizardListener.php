@@ -76,6 +76,7 @@ class AddDatePickerToRowWizardListener
                 }
 
                 $GLOBALS['TL_DCA'][$table]['fields'][$fieldName]['fields'][$columnName] = $this->addDatePicker($column);
+
                 $this->addAssets();
             }
         }
