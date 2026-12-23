@@ -33,7 +33,9 @@
         "symfony/translation-contracts": "^3.0"
     },
     "require-dev": {
-        "contao/manager-plugin": "^2.12"
+        "contao/manager-plugin": "^2.12",
+        "contao/test-case": "^5.7 || ^6.0",
+        "phpunit/phpunit": "^11.5 || ^12.4"
     },
     "conflict": {
         "contao/manager-plugin": "<2.0 || >=3.0"
@@ -43,12 +45,24 @@
             "Markocupic\\ContaoRowWizardDatePicker\\": "src/"
         }
     },
+    "autoload-dev": {
+        "psr-4": {
+            "Markocupic\\ContaoRowWizardDatePicker\\Tests\\": "tests/"
+        }
+    },
     "config": {
         "allow-plugins": {
             "contao-components/installer": false,
             "contao/manager-plugin": false,
-            "php-http/discovery": false
+            "php-http/discovery": false,
+            "dealerdirect/phpcodesniffer-composer-installer": true
         }
+    },
+    "scripts": {
+        "cs-fixer": "@php tools/ecs/vendor/bin/ecs check --config tools/ecs/config/default.php --fix --ansi",
+        "cs-check": "@php tools/ecs/vendor/bin/ecs check --config tools/ecs/config/default.php --ansi",
+        "phpstan": "@php tools/phpstan/vendor/bin/phpstan analyse --configuration=tools/phpstan/phpstan.neon.dist --memory-limit=-1 --ansi",
+        "unit-tests": "@php vendor/bin/phpunit --colors=always"
     },
     "extra": {
         "contao-manager-plugin": "Markocupic\\ContaoRowWizardDatePicker\\ContaoManager\\Plugin"

@@ -1,0 +1,6 @@
+{
+    "description": "Isolated PHPStan installation. The classes under analysis are autoloaded from the bundle's own vendor directory, see phpstan.neon.dist.",
+    "require": {
+        "phpstan/phpstan": "^2.1"
+    }
+}

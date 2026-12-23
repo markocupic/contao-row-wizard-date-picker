@@ -1,0 +1,13 @@
+{
+    "description": "Isolated easy-coding-standard installation. ECS works on the source files only, it does not need the dependencies of the bundle.",
+    "require": {
+        "markocupic/easy-coding-standard": "^13.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "contao-components/installer": false,
+            "contao/manager-plugin": false,
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    }
+}
