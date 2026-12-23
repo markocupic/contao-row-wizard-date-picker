@@ -59,8 +59,8 @@
         }
     },
     "scripts": {
-        "cs-fixer": "@php tools/ecs/vendor/bin/ecs check --config tools/ecs/config/default.php --fix --ansi",
-        "cs-check": "@php tools/ecs/vendor/bin/ecs check --config tools/ecs/config/default.php --ansi",
+        "cs-fixer": "@php tools/ecs/vendor/bin/ecs check src tests contao --config tools/ecs/config/default.php --fix --ansi",
+        "cs-check": "@php tools/ecs/vendor/bin/ecs check src tests contao --config tools/ecs/config/default.php --ansi",
         "phpstan": "@php tools/phpstan/vendor/bin/phpstan analyse --configuration=tools/phpstan/phpstan.neon.dist --memory-limit=-1 --ansi",
         "unit-tests": "@php vendor/bin/phpunit --colors=always"
     },

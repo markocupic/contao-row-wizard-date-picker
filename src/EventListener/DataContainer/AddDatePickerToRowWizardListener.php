@@ -92,6 +92,7 @@ class AddDatePickerToRowWizardListener
         }
 
         try {
+            // @phpstan-ignore argument.type (the PHPDoc says int|null, but the constructor parses a formatted date as well)
             return (new Date($value, $format))->tstamp;
         } catch (\OutOfBoundsException) {
             throw new \RuntimeException(\sprintf('Invalid date or time "%s" (expected format: "%s").', $value, $format));
